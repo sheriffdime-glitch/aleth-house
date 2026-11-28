@@ -11,7 +11,7 @@
   if (window.__alethDeskLoaded) return;
   window.__alethDeskLoaded = true;
 
-  var API = "https://proposed-coal-showed-arrested.trycloudflare.com";
+  var API = "https://symptoms-usd-auditor-cabinets.trycloudflare.com";
   var CODE = "U26XxxAub-kA";
 
   /* a cut diamond, drawn rather than typed */
