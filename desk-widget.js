@@ -11,7 +11,7 @@
   if (window.__alethDeskLoaded) return;
   window.__alethDeskLoaded = true;
 
-  var API = "https://wow-purple-lemon-binary.trycloudflare.com";
+  var API = "https://poems-surrounded-organizations-tim.trycloudflare.com";
   var CODE = "U26XxxAub-kA";
 
   /* a cut diamond, drawn rather than typed */
