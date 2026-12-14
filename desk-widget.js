@@ -11,7 +11,7 @@
   if (window.__alethDeskLoaded) return;
   window.__alethDeskLoaded = true;
 
-  var API = "https://pee-amendments-mens-administration.trycloudflare.com";
+  var API = "https://ware-details-discusses-operates.trycloudflare.com";
   var CODE = "U26XxxAub-kA";
 
   /* a cut diamond, drawn rather than typed */
