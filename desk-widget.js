@@ -11,7 +11,7 @@
   if (window.__alethDeskLoaded) return;
   window.__alethDeskLoaded = true;
 
-  var API = "https://disc-suited-scotia-baskets.trycloudflare.com";
+  var API = "https://monitor-kirk-stan-bring.trycloudflare.com";
   var CODE = "U26XxxAub-kA";
 
   /* a cut diamond, drawn rather than typed */
