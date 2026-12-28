@@ -372,7 +372,7 @@ window.PRODUCTS = [
     } }
 ];
 
-/* Wave 01 — the six that ship at launch. Everything else is in the lab. */
+/* Wave 01 — the five that ship at launch. Everything else is in the lab. */
 window.WAVE1 = ['wheel', 'everything', 'alkaline', 'multi-purpose', 'glass'];
 window.isLive = function (p) { return window.WAVE1.indexOf(p.id) !== -1; };
 
