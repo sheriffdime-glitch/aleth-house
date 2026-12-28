@@ -74,7 +74,7 @@ window.PRODUCTS = [
       intro:'Some grime has a history. The bay that has never been cleaned. The undercarriage\u2019s memory of every winter. The carbon that heat baked years ago, and the grease that layered on top of it.',
       body:'Soap does not reach it. Effort does not reach it.<br><br>CAUSTRA reaches it.',
       sections:[
-        { h:'I. On the ratio.', b:'The ladder is yours, measured by volume.\u00B9 Undiluted for baked carbon. One to three for the standard bay and undercarriage. One to ten for maintenance. Apply to a cool surface and dwell one to two minutes.' },
+        { h:'I. On the ratio.', b:'The ladder is yours, measured by volume.\u00B9 1:1 for baked carbon. One to three for the standard bay and undercarriage. One to ten for maintenance. Apply to a cool surface and dwell one to two minutes.' },
         { h:'II. On the old grime.', b:'Where the carbon is years deep, the chemistry does the heavy lifting, and the brush finishes the rest. Agitate, then let the pressure washer carry it all away: the film, the grease, the history. If the first pass spends itself breaking the surface, the second pass takes what remains.' },
         { h:'III. On the ceiling.', b:'This is the maximum lift in the line. Give it the metal, the rubber, the bay. Keep the extended dwell off the paint, keep it off the brightwork, and never let it dry on the surface.\u00B2' },
         { h:'IV. On suitability.', b:'Engine bays, undercarriages, wheel wells, tires, rubber, concrete, and the tools and grills around the machine. The delicate and the finished are not for this bottle.' },
