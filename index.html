@@ -324,7 +324,7 @@
 
 /* Ticker */
 (function(){
-  var items = ['<b>ALETH CHEMICAL CO</b>', 'THIRTEEN FORMULAS', 'TRUTH, IN FORMULATION', '16 OZ · THE ONLY SIZE', 'SIX FORMULAS · NOW POURING', 'THE FOURTEENTH · SEALED'];
+  var items = ['<b>ALETH CHEMICAL CO</b>', 'THIRTEEN FORMULAS', 'TRUTH, IN FORMULATION', '16 OZ · THE ONLY SIZE', 'FIVE FORMULAS · NOW POURING', 'THE FOURTEENTH · SEALED'];
   var half = items.map(function(i){ return '<span>' + i + '</span>'; }).join('<span>·</span>');
   document.getElementById('tickerTrack').innerHTML = half + '<span>·</span>' + half;
 })();
@@ -355,7 +355,7 @@ function vial(p, lg){
   });
 })();
 
-/* The Formula Directory: six direct doors, no repeated catalog metadata */
+/* The Formula Directory: five direct doors, no repeated catalog metadata */
 (function(){
   var directory = document.getElementById('formulaDirectory');
   directory.innerHTML = window.PRODUCTS.filter(function(p){ return window.isLive(p); }).map(function(p){
