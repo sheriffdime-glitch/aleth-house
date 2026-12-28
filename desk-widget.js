@@ -44,11 +44,12 @@
     + '.adk-gem{width:27px;height:27px;display:block}'
     + '@keyframes adk-rock{0%,54%,100%{transform:rotate(0)}'
     + '59%{transform:rotate(-28deg)}64%{transform:rotate(24deg)}69%{transform:rotate(-12deg)}75%{transform:rotate(6deg)}}'
-    + '.adk-label{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10.5px;letter-spacing:.13em;color:#101010;'
-    + 'text-transform:uppercase;white-space:nowrap;opacity:0;max-width:0;margin-right:0;'
-    + 'transition:opacity .28s ease .04s,max-width .46s cubic-bezier(.22,1,.36,1),margin-right .46s cubic-bezier(.22,1,.36,1)}'
+    + '.adk-label{display:inline-block;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10.5px;letter-spacing:.13em;color:#101010;font-weight:600;'
+    + 'text-transform:uppercase;white-space:nowrap;opacity:0;max-width:0;margin-right:0;padding:0;border-radius:999px;'
+    + 'background:#FBFAF7;border:1px solid rgba(16,16,16,.22);box-shadow:0 4px 14px rgba(16,16,16,.22);'
+    + 'transition:opacity .28s ease .04s,max-width .46s cubic-bezier(.22,1,.36,1),margin-right .46s cubic-bezier(.22,1,.36,1),padding .3s ease}'
     + '.adk-launch[data-state="pill"] .adk-label,.adk-launch[data-state="label"] .adk-label{'
-    + 'opacity:1;max-width:160px;margin-right:14px}'
+    + 'opacity:1;max-width:160px;margin-right:14px;padding:6px 11px}'
     + '.adk-launch[data-state="pill"]{animation:adk-in .7s cubic-bezier(.22,1,.36,1) both}'
     + '@keyframes adk-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}'
     /* ---------- panel ---------- */
@@ -116,7 +117,7 @@
     '</div>' +
     '<form class="adk-form"><input placeholder="Your answer…" aria-label="Your message" required>' +
     '<button type="submit">Send</button></form>' +
-    '<p class="adk-foot">Product questions only. Orders, shipping or returns: house@alethchemical.com</p>';
+    '<p class="adk-foot">Product questions only. Orders, shipping or returns: support@alethchemical.com</p>';
 
   document.body.appendChild(launch);
   document.body.appendChild(panel);
@@ -230,10 +231,10 @@
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ message: text, history: hist })
     }).then(function (r) { return r.json(); }).then(function (d) {
-      slot.textContent = d.reply || 'The desk did not answer. Email house@alethchemical.com and we will pick it up.';
+      slot.textContent = d.reply || 'The desk did not answer. Email support@alethchemical.com and we will pick it up.';
       hist.push({ role: 'user', content: text }, { role: 'assistant', content: d.reply || '' });
     }).catch(function () {
-      slot.textContent = 'The desk is offline right now. Email house@alethchemical.com and we will answer you directly.';
+      slot.textContent = 'The desk is offline right now. Email support@alethchemical.com and we will answer you directly.';
     }).then(function () {
       send.disabled = false;
       log.scrollTop = log.scrollHeight;

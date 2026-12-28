@@ -5,7 +5,7 @@
    no signup is ever silently lost or falsely confirmed. */
 (function () {
   var ALETH_NOTIFY_ENDPOINT = null; // e.g. 'https://app.brevo.com/...' — set when the service is chosen
-  var LIST_ADDRESS = 'house@alethchemical.com';
+  var LIST_ADDRESS = 'support@alethchemical.com';
 
   function validEmail(em) {
     return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em);

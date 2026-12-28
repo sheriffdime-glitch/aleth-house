@@ -56,7 +56,7 @@
     <button type="button" data-t="interior plastics and cloth seats need cleaning">interior</button>
   </div>
 
-  <p class="desk-note">For order problems, shipping or returns, email <a href="mailto:house@alethchemical.com">house@alethchemical.com</a>. This desk answers product questions only.</p>
+  <p class="desk-note">For order problems, shipping or returns, email <a href="mailto:support@alethchemical.com">support@alethchemical.com</a>. This desk answers product questions only.</p>
 
   <div class="desk-bar">
     <form id="f">
@@ -106,10 +106,10 @@
       headers: {'content-type': 'application/json'},
       body: JSON.stringify({message: text, history: hist})
     }).then(function(r){ return r.json(); }).then(function(d){
-      slot.textContent = d.reply || 'The desk did not answer. Email house@alethchemical.com and we will pick it up.';
+      slot.textContent = d.reply || 'The desk did not answer. Email support@alethchemical.com and we will pick it up.';
       hist.push({role:'user', content:text}, {role:'assistant', content:d.reply || ''});
     }).catch(function(){
-      slot.textContent = 'The desk is offline right now. Email house@alethchemical.com and we will answer you directly.';
+      slot.textContent = 'The desk is offline right now. Email support@alethchemical.com and we will answer you directly.';
     }).then(function(){
       b.disabled = false; q.focus();
     });
